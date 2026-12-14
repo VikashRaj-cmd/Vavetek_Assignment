@@ -1,0 +1,43 @@
+# --- Secrets / env (NEVER commit) ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.venv/
+venv/
+ENV/
+env/
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# --- Local/runtime files (not needed in git) ---
+*.log
+session.json
+*.tmp
+
+# --- Local zip bundles (not needed in repo) ---
+Vavetek_Assignment.zip
+
+# --- Node (just in case; assignment says exclude) ---
+node_modules/
