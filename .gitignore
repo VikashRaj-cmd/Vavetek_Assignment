@@ -40,6 +40,9 @@ session.json
 logs/*.jsonl
 !logs/sample_run.jsonl
 
+# --- Internal working docs (not part of submission) ---
+docs/
+
 # --- Local zip bundles (not needed in repo) ---
 Vavetek_Assignment.zip
 
