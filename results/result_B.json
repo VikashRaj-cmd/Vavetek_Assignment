@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "scene_id": "A",
   "request": "Use case B obstacles and limit altitude to 4 m.",
-  "status": "error",
-  "preference": "clearance",
+  "status": "ok",
+  "preference": "shortest",
   "constraints_applied": {
     "start": [
       1.0,
@@ -23,14 +23,693 @@
       "O2"
     ]
   },
-  "routes": [],
-  "recommended_route_id": null,
-  "rejected_routes": [],
-  "attempts": 0,
+  "routes": [
+    {
+      "id": "R1",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          2.5,
+          2.0
+        ],
+        [
+          6.6,
+          2.5,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "length_m": 10.131,
+      "min_clearance_m": 0.5,
+      "validation": {
+        "status": "valid",
+        "checks": {
+          "obstacle_clearance": true,
+          "bounds": true,
+          "altitude": true,
+          "distance": true
+        }
+      },
+      "rank": 1
+    },
+    {
+      "id": "R2",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          7.5,
+          2.0
+        ],
+        [
+          6.6,
+          7.5,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "length_m": 10.131,
+      "min_clearance_m": 0.5,
+      "validation": {
+        "status": "valid",
+        "checks": {
+          "obstacle_clearance": true,
+          "bounds": true,
+          "altitude": true,
+          "distance": true
+        }
+      },
+      "rank": 2
+    },
+    {
+      "id": "R3",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          9.0,
+          2.0
+        ],
+        [
+          6.6,
+          9.0,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "length_m": 12.53,
+      "min_clearance_m": 1.543,
+      "validation": {
+        "status": "valid",
+        "checks": {
+          "obstacle_clearance": true,
+          "bounds": true,
+          "altitude": true,
+          "distance": true
+        }
+      },
+      "rank": 3
+    }
+  ],
+  "recommended_route_id": "R1",
+  "rejected_routes": [
+    {
+      "id": "X1",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X3",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          0.0,
+          2.0
+        ],
+        [
+          6.6,
+          0.0,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X4",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          5.0,
+          4.0
+        ],
+        [
+          6.6,
+          5.0,
+          4.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X11",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          0.0,
+          2.0
+        ],
+        [
+          6.6,
+          0.0,
+          2.0
+        ],
+        [
+          6.6,
+          5.0,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X12",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          5.0,
+          4.0
+        ],
+        [
+          5.0,
+          7.6,
+          4.0
+        ],
+        [
+          6.6,
+          5.0,
+          4.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X13",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          5.0,
+          4.0
+        ],
+        [
+          5.0,
+          0.0,
+          4.0
+        ],
+        [
+          6.6,
+          5.0,
+          4.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X14",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          0.5,
+          2.0
+        ],
+        [
+          6.6,
+          0.5,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X15",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          1.0,
+          2.0
+        ],
+        [
+          6.6,
+          1.0,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X16",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          1.5,
+          2.0
+        ],
+        [
+          6.6,
+          1.5,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X17",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          2.0,
+          2.0
+        ],
+        [
+          6.6,
+          2.0,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X19",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          3.0,
+          2.0
+        ],
+        [
+          6.6,
+          3.0,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X20",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          3.5,
+          2.0
+        ],
+        [
+          6.6,
+          3.5,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X21",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          4.0,
+          2.0
+        ],
+        [
+          6.6,
+          4.0,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X22",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          4.5,
+          2.0
+        ],
+        [
+          6.6,
+          4.5,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X23",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          5.0,
+          2.0
+        ],
+        [
+          6.6,
+          5.0,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X24",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          5.5,
+          2.0
+        ],
+        [
+          6.6,
+          5.5,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X25",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          6.0,
+          2.0
+        ],
+        [
+          6.6,
+          6.0,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X26",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          6.5,
+          2.0
+        ],
+        [
+          6.6,
+          6.5,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X27",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          7.0,
+          2.0
+        ],
+        [
+          6.6,
+          7.0,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X33",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4,
+          5.0,
+          0.0
+        ],
+        [
+          6.6,
+          5.0,
+          0.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    }
+  ],
+  "attempts": 1,
   "max_attempts": 12,
-  "explanation": "Error (LLM_FAILURE): LLM call failed: Error code: 401 - Incorrect API key provided: gsk_u9cf********************************************rOkt. You can find your API key at https://platform.openai.com/account/api-keys.",
-  "error": {
-    "code": "LLM_FAILURE",
-    "message": "LLM call failed: Error code: 401 - Incorrect API key provided: gsk_u9cf********************************************rOkt. You can find your API key at https://platform.openai.com/account/api-keys."
-  }
+  "explanation": "Recommended R1 based on shortest preference. Found 3 distinct valid routes (R1: length=10.131 m, min_clearance=0.500 m; R2: length=10.131 m, min_clearance=0.500 m; R3: length=12.530 m, min_clearance=1.543 m). Attempts used: 1/12."
 }

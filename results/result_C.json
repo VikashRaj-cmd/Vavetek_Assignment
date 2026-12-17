@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "scene_id": "C",
   "request": "Find three routes and recommend the shortest.",
-  "status": "error",
+  "status": "infeasible",
   "preference": "shortest",
   "constraints_applied": {
     "start": [
@@ -27,9 +27,10 @@
   "rejected_routes": [],
   "attempts": 0,
   "max_attempts": 12,
-  "explanation": "Error (LLM_FAILURE): LLM call failed: Error code: 401 - Incorrect API key provided: gsk_u9cf********************************************rOkt. You can find your API key at https://platform.openai.com/account/api-keys.",
-  "error": {
-    "code": "LLM_FAILURE",
-    "message": "LLM call failed: Error code: 401 - Incorrect API key provided: gsk_u9cf********************************************rOkt. You can find your API key at https://platform.openai.com/account/api-keys."
+  "explanation": "Infeasible: Obstacle wall inflated by clearance blocks the full allowed cross-section between start and goal. (kind=proven, code=WALL_SEPARATES_START_GOAL, attempts=0/12).",
+  "shortfall": {
+    "kind": "proven",
+    "code": "WALL_SEPARATES_START_GOAL",
+    "reason": "Obstacle wall inflated by clearance blocks the full allowed cross-section between start and goal."
   }
 }
