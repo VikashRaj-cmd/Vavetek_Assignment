@@ -1,0 +1,6 @@
+{"ts": "2026-12-17T08:51:21.525343+00:00", "event": "agent_start", "scene": "datasets/case_c.json", "out": "results/result_C.json", "session": null, "provider": "stub"}
+{"ts": "2026-12-17T08:51:21.531342+00:00", "event": "constraints_applied", "constraints": {"scene_id": "C", "start": [1.0, 5.0, 2.0], "goal": [9.0, 5.0, 2.0], "bounds": {"min": [0.0, 0.0, 0.0], "max": [10.0, 10.0, 10.0]}, "max_altitude": 9.0, "max_distance": 30.0, "clearance": 0.5, "obstacles": [{"id": "wall", "min": [4.0, 0.0, 0.0], "max": [6.0, 10.0, 10.0]}], "preference": "shortest"}}
+{"ts": "2026-12-17T08:51:21.548343+00:00", "event": "tool_call", "tool": "check_infeasibility"}
+{"ts": "2026-12-17T08:51:21.563238+00:00", "event": "tool_call", "tool": "check_infeasibility", "result": true}
+{"ts": "2026-12-17T08:51:21.564255+00:00", "event": "session_saved", "path": null}
+{"ts": "2026-12-17T08:51:21.566255+00:00", "event": "result_written", "path": "results\\result_C.json", "status": "infeasible"}

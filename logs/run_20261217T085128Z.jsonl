@@ -1,0 +1,51 @@
+{"ts": "2026-12-17T08:51:28.512715+00:00", "event": "agent_start", "scene": "datasets/case_a.json", "out": "results/result_B.json", "session": "session.json", "provider": "stub"}
+{"ts": "2026-12-17T08:51:28.533999+00:00", "event": "constraints_applied", "constraints": {"scene_id": "A", "start": [1.0, 5.0, 2.0], "goal": [9.0, 5.0, 2.0], "bounds": {"min": [0.0, 0.0, 0.0], "max": [10.0, 10.0, 10.0]}, "max_altitude": 4.0, "max_distance": 30.0, "clearance": 0.5, "obstacles": [{"id": "O1", "min": [4.0, 3.0, 0.0], "max": [6.0, 7.0, 5.0]}, {"id": "O2", "min": [4.0, 0.0, 0.0], "max": [6.0, 2.0, 9.0]}], "preference": "shortest", "source_scene_ref": "B"}}
+{"ts": "2026-12-17T08:51:28.562852+00:00", "event": "tool_call", "tool": "check_infeasibility"}
+{"ts": "2026-12-17T08:51:28.563865+00:00", "event": "tool_call", "tool": "check_infeasibility", "result": false}
+{"ts": "2026-12-17T08:51:28.564856+00:00", "event": "tool_call", "tool": "generate_routes", "strategy": "auto", "attempt": 1}
+{"ts": "2026-12-17T08:51:28.568869+00:00", "event": "tool_call", "tool": "generate_routes", "strategy": "auto", "candidate_count": 41}
+{"ts": "2026-12-17T08:51:28.575869+00:00", "event": "validation", "route_id": "X1", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.588894+00:00", "event": "validation", "route_id": "T2", "status": "valid", "length_m": 10.277, "min_clearance_m": 0.6}
+{"ts": "2026-12-17T08:51:28.601359+00:00", "event": "validation", "route_id": "X3", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.607611+00:00", "event": "validation", "route_id": "X4", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.620539+00:00", "event": "validation", "route_id": "T5", "status": "valid", "length_m": 10.729, "min_clearance_m": 0.9}
+{"ts": "2026-12-17T08:51:28.636524+00:00", "event": "validation", "route_id": "T6", "status": "valid", "length_m": 11.361, "min_clearance_m": 1.25}
+{"ts": "2026-12-17T08:51:28.651524+00:00", "event": "validation", "route_id": "T7", "status": "valid", "length_m": 12.02, "min_clearance_m": 1.429}
+{"ts": "2026-12-17T08:51:28.668185+00:00", "event": "validation", "route_id": "T8", "status": "valid", "length_m": 13.049, "min_clearance_m": 1.645}
+{"ts": "2026-12-17T08:51:28.685575+00:00", "event": "validation", "route_id": "T9", "status": "valid", "length_m": 14.292, "min_clearance_m": 1.839}
+{"ts": "2026-12-17T08:51:28.701005+00:00", "event": "validation", "route_id": "T10", "status": "valid", "length_m": 13.2, "min_clearance_m": 0.6}
+{"ts": "2026-12-17T08:51:28.715114+00:00", "event": "validation", "route_id": "X11", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.725295+00:00", "event": "validation", "route_id": "X12", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.737952+00:00", "event": "validation", "route_id": "X13", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.746283+00:00", "event": "validation", "route_id": "X14", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.755789+00:00", "event": "validation", "route_id": "X15", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.770016+00:00", "event": "validation", "route_id": "X16", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.777016+00:00", "event": "validation", "route_id": "X17", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.789016+00:00", "event": "validation", "route_id": "T18", "status": "valid", "length_m": 10.131, "min_clearance_m": 0.5}
+{"ts": "2026-12-17T08:51:28.795016+00:00", "event": "validation", "route_id": "X19", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.801016+00:00", "event": "validation", "route_id": "X20", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.807017+00:00", "event": "validation", "route_id": "X21", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.813022+00:00", "event": "validation", "route_id": "X22", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.819016+00:00", "event": "validation", "route_id": "X23", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.824016+00:00", "event": "validation", "route_id": "X24", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.833019+00:00", "event": "validation", "route_id": "X25", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.839016+00:00", "event": "validation", "route_id": "X26", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.846017+00:00", "event": "validation", "route_id": "X27", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.857016+00:00", "event": "validation", "route_id": "T28", "status": "valid", "length_m": 10.131, "min_clearance_m": 0.5}
+{"ts": "2026-12-17T08:51:28.869017+00:00", "event": "validation", "route_id": "T29", "status": "valid", "length_m": 10.884, "min_clearance_m": 1.0}
+{"ts": "2026-12-17T08:51:28.883239+00:00", "event": "validation", "route_id": "T30", "status": "valid", "length_m": 11.688, "min_clearance_m": 1.343}
+{"ts": "2026-12-17T08:51:28.898283+00:00", "event": "validation", "route_id": "T31", "status": "valid", "length_m": 12.53, "min_clearance_m": 1.543}
+{"ts": "2026-12-17T08:51:28.913599+00:00", "event": "validation", "route_id": "T32", "status": "valid", "length_m": 13.4, "min_clearance_m": 1.706}
+{"ts": "2026-12-17T08:51:28.919598+00:00", "event": "validation", "route_id": "X33", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.926592+00:00", "event": "validation", "route_id": "X34", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.931305+00:00", "event": "validation", "route_id": "X35", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.938382+00:00", "event": "validation", "route_id": "X36", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.944185+00:00", "event": "validation", "route_id": "X37", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.951417+00:00", "event": "validation", "route_id": "X38", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.959898+00:00", "event": "validation", "route_id": "X39", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T08:51:28.972903+00:00", "event": "validation", "route_id": "T40", "status": "valid", "length_m": 11.523, "min_clearance_m": 1.298}
+{"ts": "2026-12-17T08:51:28.987168+00:00", "event": "validation", "route_id": "T41", "status": "valid", "length_m": 11.853, "min_clearance_m": 1.387}
+{"ts": "2026-12-17T08:51:28.987168+00:00", "event": "decision", "attempt": 1, "distinct_valid": 15, "strategy": "auto"}
+{"ts": "2026-12-17T08:51:30.897159+00:00", "event": "tool_call", "tool": "rank_routes", "distinct_count": 3}
+{"ts": "2026-12-17T08:51:30.903951+00:00", "event": "session_saved", "path": "session.json"}
+{"ts": "2026-12-17T08:51:30.925027+00:00", "event": "result_written", "path": "results\\result_B.json", "status": "ok"}
