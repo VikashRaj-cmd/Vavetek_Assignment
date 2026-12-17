@@ -36,8 +36,9 @@ desktop.ini
 session.json
 *.tmp
 
-# --- Runtime logs (sample_run.jsonl added manually in Stage 9) ---
+# --- Runtime logs (only sample_run.jsonl is committed) ---
 logs/*.jsonl
+!logs/sample_run.jsonl
 
 # --- Local zip bundles (not needed in repo) ---
 Vavetek_Assignment.zip

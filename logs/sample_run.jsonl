@@ -1,0 +1,65 @@
+{"event": "run_separator", "run": "Case A — result_A.json (shortest preference, 1 obstacle)"}
+{"ts": "2026-12-17T09:27:25.037113+00:00", "event": "agent_start", "scene": "datasets/case_a.json", "out": "results/result_A.json", "session": "session.json", "provider": "stub"}
+{"ts": "2026-12-17T09:27:25.040118+00:00", "event": "constraints_applied", "constraints": {"scene_id": "A", "start": [1.0, 5.0, 2.0], "goal": [9.0, 5.0, 2.0], "bounds": {"min": [0.0, 0.0, 0.0], "max": [10.0, 10.0, 10.0]}, "max_altitude": 9.0, "max_distance": 30.0, "clearance": 0.5, "obstacles": [{"id": "O1", "min": [4.0, 3.0, 0.0], "max": [6.0, 7.0, 5.0]}], "preference": "shortest"}}
+{"ts": "2026-12-17T09:27:25.051114+00:00", "event": "tool_call", "tool": "check_infeasibility"}
+{"ts": "2026-12-17T09:27:25.059983+00:00", "event": "tool_call", "tool": "check_infeasibility", "result": false}
+{"ts": "2026-12-17T09:27:25.060993+00:00", "event": "tool_call", "tool": "generate_routes", "strategy": "auto", "attempt": 1}
+{"ts": "2026-12-17T09:27:25.063997+00:00", "event": "tool_call", "tool": "generate_routes", "strategy": "auto", "candidate_count": 52}
+{"ts": "2026-12-17T09:27:25.069996+00:00", "event": "validation", "route_id": "X1", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T09:27:25.077991+00:00", "event": "validation", "route_id": "T2", "status": "valid", "length_m": 10.277, "min_clearance_m": 0.6}
+{"ts": "2026-12-17T09:27:25.088036+00:00", "event": "validation", "route_id": "T3", "status": "valid", "length_m": 10.277, "min_clearance_m": 0.6}
+{"ts": "2026-12-17T09:27:25.100991+00:00", "event": "validation", "route_id": "T4", "status": "valid", "length_m": 11.853, "min_clearance_m": 0.6}
+{"ts": "2026-12-17T09:27:25.108995+00:00", "event": "validation", "route_id": "T5", "status": "valid", "length_m": 10.729, "min_clearance_m": 0.9}
+{"ts": "2026-12-17T09:27:25.128997+00:00", "event": "validation", "route_id": "T8", "status": "valid", "length_m": 11.361, "min_clearance_m": 1.25}
+{"ts": "2026-12-17T09:27:25.159062+00:00", "event": "validation", "route_id": "T10", "status": "valid", "length_m": 13.049, "min_clearance_m": 1.157}
+{"ts": "2026-12-17T09:27:25.167874+00:00", "event": "validation", "route_id": "T11", "status": "valid", "length_m": 12.02, "min_clearance_m": 1.429}
+{"ts": "2026-12-17T09:27:25.195220+00:00", "event": "validation", "route_id": "T14", "status": "valid", "length_m": 13.049, "min_clearance_m": 1.645}
+{"ts": "2026-12-17T09:27:25.222963+00:00", "event": "validation", "route_id": "T17", "status": "valid", "length_m": 14.292, "min_clearance_m": 1.839}
+{"ts": "2026-12-17T09:27:25.318786+00:00", "event": "validation", "route_id": "X29", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T09:27:25.318786+00:00", "event": "validation", "route_id": "X30", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T09:27:25.462342+00:00", "event": "decision", "attempt": 1, "distinct_valid": 35, "strategy": "auto"}
+{"ts": "2026-12-17T09:27:27.294064+00:00", "event": "tool_call", "tool": "rank_routes", "distinct_count": 3}
+{"ts": "2026-12-17T09:27:27.297065+00:00", "event": "session_saved", "path": "session.json"}
+{"ts": "2026-12-17T09:27:27.300068+00:00", "event": "result_written", "path": "results/result_A.json", "status": "ok"}
+{"event": "run_separator", "run": "Case B — result_B.json (altitude=4, obstacles O1+O2, session retained)"}
+{"ts": "2026-12-17T09:27:27.602600+00:00", "event": "agent_start", "scene": "datasets/case_a.json", "out": "results/result_B.json", "session": "session.json", "provider": "stub"}
+{"ts": "2026-12-17T09:27:27.610601+00:00", "event": "constraints_applied", "constraints": {"scene_id": "A", "start": [1.0, 5.0, 2.0], "goal": [9.0, 5.0, 2.0], "max_altitude": 4.0, "max_distance": 30.0, "clearance": 0.5, "obstacles": [{"id": "O1", "min": [4.0, 3.0, 0.0], "max": [6.0, 7.0, 5.0]}, {"id": "O2", "min": [4.0, 0.0, 0.0], "max": [6.0, 2.0, 9.0]}], "preference": "shortest", "source_scene_ref": "B"}}
+{"ts": "2026-12-17T09:27:27.630867+00:00", "event": "tool_call", "tool": "check_infeasibility"}
+{"ts": "2026-12-17T09:27:27.631866+00:00", "event": "tool_call", "tool": "check_infeasibility", "result": false}
+{"ts": "2026-12-17T09:27:27.631866+00:00", "event": "tool_call", "tool": "generate_routes", "strategy": "auto", "attempt": 1}
+{"ts": "2026-12-17T09:27:27.635860+00:00", "event": "tool_call", "tool": "generate_routes", "strategy": "auto", "candidate_count": 41}
+{"ts": "2026-12-17T09:27:27.642863+00:00", "event": "validation", "route_id": "X1", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T09:27:27.655865+00:00", "event": "validation", "route_id": "T2", "status": "valid", "length_m": 10.277, "min_clearance_m": 0.6}
+{"ts": "2026-12-17T09:27:27.668865+00:00", "event": "validation", "route_id": "X3", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T09:27:27.688866+00:00", "event": "validation", "route_id": "T5", "status": "valid", "length_m": 10.729, "min_clearance_m": 0.9}
+{"ts": "2026-12-17T09:27:27.701864+00:00", "event": "validation", "route_id": "T6", "status": "valid", "length_m": 11.361, "min_clearance_m": 1.25}
+{"ts": "2026-12-17T09:27:27.740861+00:00", "event": "validation", "route_id": "T9", "status": "valid", "length_m": 14.292, "min_clearance_m": 1.839}
+{"ts": "2026-12-17T09:27:28.029395+00:00", "event": "decision", "attempt": 1, "distinct_valid": 15, "strategy": "auto"}
+{"ts": "2026-12-17T09:27:29.668993+00:00", "event": "tool_call", "tool": "rank_routes", "distinct_count": 3}
+{"ts": "2026-12-17T09:27:29.671990+00:00", "event": "session_saved", "path": "session.json"}
+{"ts": "2026-12-17T09:27:29.675990+00:00", "event": "result_written", "path": "results/result_B.json", "status": "ok"}
+{"event": "run_separator", "run": "Case B clearance — result_B_clearance.json (preference switched to clearance, all other constraints retained)"}
+{"ts": "2026-12-17T09:27:29.888115+00:00", "event": "agent_start", "scene": "datasets/case_a.json", "out": "results/result_B_clearance.json", "session": "session.json", "provider": "stub"}
+{"ts": "2026-12-17T09:27:29.888115+00:00", "event": "constraints_applied", "constraints": {"scene_id": "A", "start": [1.0, 5.0, 2.0], "goal": [9.0, 5.0, 2.0], "max_altitude": 4.0, "max_distance": 30.0, "clearance": 0.5, "obstacles": [{"id": "O1", "min": [4.0, 3.0, 0.0], "max": [6.0, 7.0, 5.0]}, {"id": "O2", "min": [4.0, 0.0, 0.0], "max": [6.0, 2.0, 9.0]}], "preference": "clearance", "source_scene_ref": "B"}}
+{"ts": "2026-12-17T09:27:29.904465+00:00", "event": "tool_call", "tool": "check_infeasibility"}
+{"ts": "2026-12-17T09:27:29.905539+00:00", "event": "tool_call", "tool": "check_infeasibility", "result": false}
+{"ts": "2026-12-17T09:27:29.906535+00:00", "event": "tool_call", "tool": "generate_routes", "strategy": "auto", "attempt": 1}
+{"ts": "2026-12-17T09:27:29.908969+00:00", "event": "tool_call", "tool": "generate_routes", "strategy": "auto", "candidate_count": 41}
+{"ts": "2026-12-17T09:27:29.915876+00:00", "event": "validation", "route_id": "X1", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T09:27:29.915876+00:00", "event": "validation", "route_id": "T2", "status": "valid", "length_m": 10.277, "min_clearance_m": 0.6}
+{"ts": "2026-12-17T09:27:29.934741+00:00", "event": "validation", "route_id": "X3", "status": "rejected", "failed_checks": ["obstacle_clearance"]}
+{"ts": "2026-12-17T09:27:29.943776+00:00", "event": "validation", "route_id": "T5", "status": "valid", "length_m": 10.729, "min_clearance_m": 0.9}
+{"ts": "2026-12-17T09:27:29.962487+00:00", "event": "validation", "route_id": "T6", "status": "valid", "length_m": 11.361, "min_clearance_m": 1.25}
+{"ts": "2026-12-17T09:27:29.987949+00:00", "event": "validation", "route_id": "T8", "status": "valid", "length_m": 13.049, "min_clearance_m": 1.645}
+{"ts": "2026-12-17T09:27:29.999254+00:00", "event": "validation", "route_id": "T9", "status": "valid", "length_m": 14.292, "min_clearance_m": 1.839}
+{"ts": "2026-12-17T09:27:30.249269+00:00", "event": "decision", "attempt": 1, "distinct_valid": 15, "strategy": "auto"}
+{"ts": "2026-12-17T09:27:33.561856+00:00", "event": "tool_call", "tool": "rank_routes", "distinct_count": 3}
+{"ts": "2026-12-17T09:27:33.561856+00:00", "event": "session_saved", "path": "session.json"}
+{"ts": "2026-12-17T09:27:33.578321+00:00", "event": "result_written", "path": "results/result_B_clearance.json", "status": "ok"}
+{"event": "run_separator", "run": "Case C — result_C.json (infeasible: wall blocks full cross-section)"}
+{"ts": "2026-12-17T09:27:33.784097+00:00", "event": "agent_start", "scene": "datasets/case_c.json", "out": "results/result_C.json", "session": null, "provider": "stub"}
+{"ts": "2026-12-17T09:27:33.798924+00:00", "event": "constraints_applied", "constraints": {"scene_id": "C", "start": [1.0, 5.0, 2.0], "goal": [9.0, 5.0, 2.0], "max_altitude": 9.0, "max_distance": 30.0, "clearance": 0.5, "obstacles": [{"id": "wall", "min": [4.0, 0.0, 0.0], "max": [6.0, 10.0, 10.0]}], "preference": "shortest"}}
+{"ts": "2026-12-17T09:27:33.810006+00:00", "event": "tool_call", "tool": "check_infeasibility"}
+{"ts": "2026-12-17T09:27:33.811008+00:00", "event": "tool_call", "tool": "check_infeasibility", "result": true}
+{"ts": "2026-12-17T09:27:33.811008+00:00", "event": "session_saved", "path": null}
+{"ts": "2026-12-17T09:27:33.811772+00:00", "event": "result_written", "path": "results/result_C.json", "status": "infeasible"}
