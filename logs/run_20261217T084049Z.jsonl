@@ -1,4 +1,0 @@
-{"ts": "2026-12-17T08:40:49.229596+00:00", "event": "agent_start", "scene": "datasets/case_a.json", "out": "results/result_A.json", "session": "session.json", "provider": "stub "}
-{"ts": "2026-12-17T08:40:49.248104+00:00", "event": "constraints_applied", "constraints": {"scene_id": "A", "start": [1.0, 5.0, 2.0], "goal": [9.0, 5.0, 2.0], "bounds": {"min": [0.0, 0.0, 0.0], "max": [10.0, 10.0, 10.0]}, "max_altitude": 9.0, "max_distance": 30.0, "clearance": 0.5, "obstacles": [{"id": "O1", "min": [4.0, 3.0, 0.0], "max": [6.0, 7.0, 5.0]}], "preference": "shortest"}}
-{"ts": "2026-12-17T08:40:49.279028+00:00", "event": "error", "code": "LLM_FAILURE", "message": "openai package required: pip install openai"}
-{"ts": "2026-12-17T08:40:49.281013+00:00", "event": "result_written", "path": "results\\result_A.json", "status": "error"}
